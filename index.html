@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>단효주 | 연구 포트폴리오 · Hyoju Dan, Ph.D. in Tourism</title>
+<meta name="description" content="단효주 연구 포트폴리오 — 관광·환대 산업 인적자원, 질적 연구방법론(Q방법론·근거이론·현상학), 서비스품질, 해양레저관광." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --ink:#1a2233;
+    --ink-soft:#46506a;
+    --muted:#7b8499;
+    --line:#e6e8ef;
+    --bg:#fbfbfd;
+    --card:#ffffff;
+    --accent:#1f5673;       /* deep teal-navy */
+    --accent-2:#c2884e;     /* warm brass */
+    --accent-soft:#eaf1f4;
+    --shadow:0 1px 2px rgba(20,30,55,.04),0 8px 30px rgba(20,30,55,.06);
+    --radius:16px;
+    --maxw:980px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Noto Sans KR",system-ui,-apple-system,sans-serif;
+    color:var(--ink);background:var(--bg);line-height:1.7;
+    -webkit-font-smoothing:antialiased;font-weight:400;
+  }
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .serif{font-family:"Noto Serif KR",serif}
+
+  /* ---------- Top nav ---------- */
+  header.nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(251,251,253,.82);backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{
+    max-width:var(--maxw);margin:0 auto;padding:14px 24px;
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+  }
+  .brand{font-family:"Noto Serif KR",serif;font-weight:700;font-size:1.05rem;letter-spacing:.01em}
+  .brand span{color:var(--accent)}
+  nav.menu{display:flex;gap:4px;flex-wrap:wrap}
+  nav.menu a{
+    color:var(--ink-soft);font-size:.86rem;font-weight:500;
+    padding:6px 11px;border-radius:999px;transition:.15s;
+  }
+  nav.menu a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
+  .nav-toggle{display:none}
+
+  /* ---------- Layout ---------- */
+  main{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  section{padding:54px 0 8px;scroll-margin-top:74px}
+  .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:26px}
+  .sec-head h2{
+    font-family:"Noto Serif KR",serif;font-size:1.5rem;font-weight:700;color:var(--ink);
+    position:relative;padding-left:16px;
+  }
+  .sec-head h2::before{
+    content:"";position:absolute;left:0;top:.18em;bottom:.18em;width:4px;border-radius:4px;
+    background:linear-gradient(var(--accent),var(--accent-2));
+  }
+  .sec-head .en{color:var(--muted);font-size:.82rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:64px 0 40px;display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:center}
+  .avatar{
+    width:140px;height:140px;border-radius:50%;overflow:hidden;
+    background:linear-gradient(135deg,var(--accent),#2b7392);
+    color:#fff;display:grid;place-items:center;position:relative;
+    font-family:"Noto Serif KR",serif;font-size:2.6rem;font-weight:700;
+    box-shadow:var(--shadow);letter-spacing:.04em;border:4px solid #fff;
+  }
+  .avatar img{width:100%;height:100%;object-fit:cover;object-position:center center;display:block}
+  .avatar .initial{display:none}
+  .avatar.noimg .initial{display:block}
+  .hero h1{font-family:"Noto Serif KR",serif;font-size:2.4rem;font-weight:700;line-height:1.2}
+  .hero h1 .en{display:block;font-size:1.05rem;font-weight:500;color:var(--muted);margin-top:6px;letter-spacing:.02em}
+  .hero .role{color:var(--accent);font-weight:600;margin-top:12px;font-size:1.02rem}
+  .contact{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:.92rem;color:var(--ink-soft)}
+  .contact a,.contact span{display:inline-flex;align-items:center;gap:7px}
+  .contact svg{width:16px;height:16px;flex:none;color:var(--accent)}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+  .tag{background:var(--accent-soft);color:var(--accent);font-size:.78rem;font-weight:600;padding:5px 12px;border-radius:999px}
+
+  /* ---------- Cards / timeline ---------- */
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:22px 24px;margin-bottom:16px;
+  }
+  .edu{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+  .edu .deg{font-weight:700;font-size:1.06rem;font-family:"Noto Serif KR",serif}
+  .edu .org{color:var(--ink-soft);margin-top:3px}
+  .edu .meta{color:var(--muted);font-size:.9rem;margin-top:4px}
+  .edu .date{color:var(--accent);font-weight:600;font-size:.9rem;white-space:nowrap}
+  .badge{display:inline-block;background:var(--accent-2);color:#fff;font-size:.72rem;font-weight:600;padding:2px 9px;border-radius:6px;margin-left:8px;vertical-align:middle}
+
+  .lead{font-size:1.05rem;color:var(--ink-soft);line-height:1.95}
+  .lead strong{color:var(--ink);font-weight:600}
+
+  /* research experience timeline */
+  .tl{position:relative;padding-left:26px}
+  .tl::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line)}
+  .tl-item{position:relative;margin-bottom:22px}
+  .tl-item::before{content:"";position:absolute;left:-26px;top:6px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--accent)}
+  .tl-item h3{font-size:1.04rem;font-weight:700}
+  .tl-item .sub{color:var(--accent);font-weight:600;font-size:.9rem;margin:2px 0 6px}
+  .tl-item .when{color:var(--muted);font-size:.85rem}
+  .tl-item p{color:var(--ink-soft);font-size:.95rem;margin-top:6px}
+
+  /* publications */
+  ol.pubs{list-style:none;counter-reset:pub}
+  ol.pubs li{
+    position:relative;padding:16px 18px 16px 52px;border-bottom:1px solid var(--line);
+  }
+  ol.pubs li:last-child{border-bottom:none}
+  ol.pubs li::before{
+    counter-increment:pub;content:counter(pub);
+    position:absolute;left:14px;top:16px;
+    width:26px;height:26px;border-radius:50%;background:var(--accent-soft);color:var(--accent);
+    font-size:.8rem;font-weight:700;display:grid;place-items:center;
+  }
+  .pub-title{font-weight:600;color:var(--ink)}
+  .pub-meta{color:var(--ink-soft);font-size:.92rem;margin-top:2px}
+  .pub-meta em{color:var(--accent);font-style:normal;font-weight:600}
+  .me{background:linear-gradient(transparent 62%,rgba(194,136,78,.28) 0)}
+  .yr{display:inline-block;background:var(--ink);color:#fff;font-size:.72rem;font-weight:600;padding:1px 8px;border-radius:5px;margin-left:6px}
+  .doi{display:inline-block;background:var(--accent-soft);color:var(--accent);font-size:.72rem;font-weight:600;padding:1px 8px;border-radius:5px;margin-left:4px;text-decoration:none}
+  .doi:hover{background:var(--accent);color:#fff;text-decoration:none}
+
+  /* two-col grids */
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .mini h3{font-size:.95rem;color:var(--accent);font-weight:700;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+  .mini ul{list-style:none}
+  .mini li{padding:8px 0;border-bottom:1px dashed var(--line);font-size:.94rem;color:var(--ink-soft)}
+  .mini li:last-child{border-bottom:none}
+  .mini li b{color:var(--ink);font-weight:600}
+  .mini li .y{color:var(--muted);font-size:.82rem;float:right}
+
+  .skillgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+  .skillcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow)}
+  .skillcard h3{font-size:.95rem;color:var(--accent);margin-bottom:12px;display:flex;align-items:center;gap:8px}
+  .chips{display:flex;flex-wrap:wrap;gap:7px}
+  .chip{background:var(--accent-soft);color:var(--accent);font-size:.8rem;font-weight:500;padding:5px 11px;border-radius:8px}
+  .chip.alt{background:#f4eee5;color:var(--accent-2)}
+
+  .note{font-size:.82rem;color:var(--muted);margin-top:10px}
+  .note b{color:var(--accent-2)}
+
+  /* dissertation highlight */
+  .thesis{background:linear-gradient(180deg,#f7fafb,#fff);border-color:#d7e4ea}
+  .thesis-tag{display:inline-block;background:var(--accent);color:#fff;font-size:.72rem;font-weight:600;letter-spacing:.04em;padding:3px 11px;border-radius:6px;margin-bottom:12px}
+  .thesis-title{font-family:"Noto Serif KR",serif;font-size:1.18rem;font-weight:700;color:var(--ink);line-height:1.45}
+  .thesis-sub{color:var(--accent);font-weight:600;font-size:.9rem;margin:6px 0 12px}
+  .thesis-desc{color:var(--ink-soft);font-size:.95rem}
+  .thesis-desc b{color:var(--ink);font-weight:600}
+
+  /* projects table */
+  .subhead{font-size:1.02rem;font-weight:700;color:var(--accent);margin:30px 0 14px;display:flex;align-items:center;gap:9px}
+  .subhead .en{color:var(--muted);font-size:.78rem;font-weight:500;letter-spacing:.05em;text-transform:uppercase}
+  .tbl-wrap{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+  table.proj{width:100%;border-collapse:collapse;font-size:.9rem}
+  table.proj th{background:var(--accent-soft);color:var(--accent);font-weight:600;text-align:left;padding:11px 16px;font-size:.82rem;letter-spacing:.02em}
+  table.proj td{padding:11px 16px;border-top:1px solid var(--line);color:var(--ink-soft);vertical-align:top}
+  table.proj tr:hover td{background:#fafbfd}
+  table.proj td.t{color:var(--ink);font-weight:500}
+  table.proj td.d{white-space:nowrap;color:var(--accent);font-weight:600;font-size:.84rem}
+  table.proj td.o{white-space:nowrap;color:var(--muted);font-size:.85rem}
+  @media (max-width:720px){
+    table.proj .hide-m{display:none}
+    table.proj th,table.proj td{padding:9px 10px}
+  }
+
+  footer{margin-top:60px;border-top:1px solid var(--line);padding:30px 24px 50px;text-align:center;color:var(--muted);font-size:.85rem}
+  footer .brand-f{font-family:"Noto Serif KR",serif;color:var(--ink);font-weight:700;font-size:1rem}
+
+  @media (max-width:720px){
+    .hero{grid-template-columns:1fr;text-align:center;gap:20px;padding:40px 0 28px}
+    .avatar{margin:0 auto}
+    .contact{justify-content:center}
+    .tags{justify-content:center}
+    .grid2{grid-template-columns:1fr}
+    nav.menu{display:none}
+    .hero h1{font-size:2rem}
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <div class="brand">단효주 <span>· 研究 Portfolio</span></div>
+    <nav class="menu">
+      <a href="#about">소개</a>
+      <a href="#education">학력</a>
+      <a href="#interests">연구분야</a>
+      <a href="#experience">연구경력</a>
+      <a href="#publications">논문</a>
+      <a href="#presentations">학술발표</a>
+      <a href="#awards">수상·연구비</a>
+      <a href="#skills">기술</a>
+      <a href="#memberships">학회·자격</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section id="about" class="hero">
+    <div class="avatar"><img src="profile.jpg" alt="단효주 프로필 사진" onerror="this.style.display='none';this.parentNode.classList.add('noimg')"><span class="initial">단</span></div>
+    <div>
+      <h1>단효주
+        <span class="en">Hyoju Dan</span>
+      </h1>
+      <div class="role">관광학 박사과정 수료 · Ph.D. Candidate in Tourism</div>
+      <p style="color:var(--ink-soft);margin-top:8px">한양대학교 대학원 관광학과 (석·박사 통합과정) · 2026.08 박사학위 수여예정</p>
+      <div class="contact">
+        <a href="mailto:dhj0804@hanyang.ac.kr">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          dhj0804@hanyang.ac.kr
+        </a>
+        <a href="mailto:eksgywn0804@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          eksgywn0804@gmail.com
+        </a>
+        <span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/></svg>
+          서울, 대한민국
+        </span>
+      </div>
+      <div class="tags">
+        <span class="tag">관광·환대 인적자원</span>
+        <span class="tag">질적 연구방법론</span>
+        <span class="tag">서비스 품질</span>
+        <span class="tag">해양레저관광</span>
+        <span class="tag">포용적 관광</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="sec-head"><h2>학력</h2><span class="en">Education</span></div>
+
+    <div class="card">
+      <div class="edu">
+        <div>
+          <div class="deg">관광학 박사 (Ph.D. in Tourism) <span class="badge">2026.08 수여예정</span></div>
+          <div class="org">한양대학교 대학원 관광학과 · 석·박사 학위통합과정 (연구등록 5기)</div>
+          <div class="meta">지도교수: 조민호 교수 · 학위수여예정일 2026.08.20</div>
+        </div>
+        <div class="date">2021 – 2026</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="edu">
+        <div>
+          <div class="deg">경영학사 (B.B.A.)</div>
+          <div class="org">한양대학교 경영대학 경영학부</div>
+          <div class="meta">졸업 2021.02.19</div>
+        </div>
+        <div class="date">~ 2021.02</div>
+      </div>
+    </div>
+    <p class="note"><b>확인 필요:</b> 석사 학위를 별도로 취득하셨다면 추가하겠습니다. (현재 석·박사 통합과정 기준으로 작성)</p>
+
+    <div class="card thesis">
+      <div class="thesis-tag">박사학위논문 · Doctoral Dissertation</div>
+      <h3 class="thesis-title">호텔산업 사회초년생의 통합적 직무경험에 관한 연구</h3>
+      <p class="thesis-sub">한양대학교 대학원 관광학과 · 지도교수 조민호 · 2026-1 최종심사 (2026.08 학위수여예정)</p>
+      <p class="thesis-desc">
+        호텔산업 사회초년생이 직무를 수행하며 다양한 <b>내적자원(정서·사고·현존·자기이해·주체성·자기존중·대인관계)</b>을
+        일관된 체계로 형성해가는 <b>통합적 직무경험</b>을 규명. <b>근거이론(심층면담 10명)으로 실체이론을 도출</b>하고,
+        <b>척도개발 절차(예비조사 352명 → 본조사 465명)로 16요인 52문항 측정도구를 개발·타당화</b>한
+        <b>근거이론 혼합연구(MM-GT)</b> 설계.
+      </p>
+    </div>
+  </section>
+
+  <!-- RESEARCH INTERESTS -->
+  <section id="interests">
+    <div class="sec-head"><h2>연구 및 관심 분야</h2><span class="en">Research Interests</span></div>
+    <div class="card">
+      <p class="lead">
+        저의 연구는 <strong>관광·환대 산업의 인적자원</strong>, 특히 사회초년생이 직무를 수행하며
+        <strong>내적자원을 일관된 체계로 형성해가는 통합적 직무경험</strong>에 주목합니다.
+        박사학위논문에서는 <strong>근거이론(발견)과 척도개발(검증)을 잇는 혼합연구(MM-GT)</strong> 설계를 통해
+        호텔산업 사회초년생의 통합적 직무경험에 관한 실체이론을 도출하고 이를 측정하는 척도를 개발·타당화하였습니다.
+        방법론적으로는 <strong>근거이론·현상학·Q방법론</strong> 등 질적 접근과 <strong>KANO–Timko·PCSI</strong> 등
+        정량적 서비스품질 분석을 함께 활용하여 현상의 주관적 의미와 객관적 개선 우선순위를 통합적으로 규명합니다.
+        나아가 <strong>해양레저관광</strong>과 <strong>발달장애인 가족 여행 등 포용적 관광</strong>으로 관심을 확장하며,
+        산업 현장의 문제를 학술적 엄밀성과 정책적 실효성으로 연결하는 연구를 지향합니다.
+      </p>
+      <p class="note">※ 지원 동기·연구 방향에 맞춰 문구는 자유롭게 수정 가능합니다.</p>
+    </div>
+  </section>
+
+  <!-- RESEARCH EXPERIENCE -->
+  <section id="experience">
+    <div class="sec-head"><h2>연구 경력</h2><span class="en">Research Experience</span></div>
+    <div class="card tl">
+
+      <div class="tl-item">
+        <h3>연구원 (Researcher)</h3>
+        <div class="sub">국립한국해양대학교 산학협력단 · 연구책임자 신학승</div>
+        <div class="when">2025.04 – 2026.12</div>
+        <p>「해양레저관광 분야 글로벌 수준의 산업 맞춤형 혁신인력 양성 및 선도기술 확보」 사업에 연구원으로 참여,
+           해양레저관광 인력양성 및 산업 혁신 과제 수행. (인건비 계상 100%)</p>
+      </div>
+
+      <div class="tl-item">
+        <h3>연구보조원 (Research Assistant)</h3>
+        <div class="sub">한국연구재단 · 연구책임자 조민호 (한양대학교)</div>
+        <div class="when">2025.06 – 2026.02</div>
+        <p>「관광산업 사회초년생의 통합적 직무경험 종단적 연구」 — 신입 종사자의 직무경험을 종단적으로 추적하는
+           질적·종단 연구 설계 및 자료수집·분석 지원.</p>
+      </div>
+
+      <div class="tl-item">
+        <h3>연구보조원 · BK21 FOUR 교육연구팀</h3>
+        <div class="sub">「100세 시대의 트랜스포메이션 관광 교육연구팀」 · 연구책임자 김남조 (한국연구재단)</div>
+        <div class="when">2021.03 – 2024.02</div>
+        <p>BK21 FOUR 사업 2~4차년도 교육연구팀 연구보조원으로 참여하며 다수의 학술 프로젝트 및 논문 연구 수행.</p>
+      </div>
+
+      <div class="tl-item">
+        <h3>연구보조원 · 다수 국책/교내 연구과제</h3>
+        <div class="sub">한국연구재단 · 한양대학교 · 연구책임자 조민호 외</div>
+        <div class="when">2021 – 2024</div>
+        <p>프리다이빙·체험경제이론, 호텔 종사자 고용불안정·서번트 리더십, 언택트 서비스 호텔 브랜드 가치,
+           COVID-19 해외여행 행동의도 등 관광·환대 분야 다수 과제에 연구보조원으로 참여.</p>
+      </div>
+
+    </div>
+
+    <div class="subhead">📋 연구 용역 · 프로젝트 <span class="en">Commissioned Research &amp; Consulting</span></div>
+    <div class="tbl-wrap">
+      <table class="proj">
+        <thead>
+          <tr>
+            <th>연구과제명</th>
+            <th>참여기간</th>
+            <th class="hide-m">역할</th>
+            <th>발주처</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="t">양평관광 대표간식 공모전 용역</td><td class="d">2026.01–2026.07</td><td class="hide-m">연구원</td><td class="o">양평군청 관광과</td></tr>
+          <tr><td class="t">이용자 중심의 거점공간 서비스 품질 진단 및 데이터 기반 미래형 거점 모델 개발 연구</td><td class="d">2026.05–2026.10</td><td class="hide-m">연구원</td><td class="o">한국도로공사 도로교통연구원</td></tr>
+          <tr><td class="t">시장 맞춤형 마케팅 전략 조사연구</td><td class="d">2025.07–2025.12</td><td class="hide-m">연구원</td><td class="o">한국관광공사</td></tr>
+          <tr><td class="t">2025년 소담스퀘어 충북 디지털커머스 활성화를 위한 지역관광 연계방안 연구</td><td class="d">2025.06–2025.11</td><td class="hide-m">연구원</td><td class="o">소담스퀘어 충북</td></tr>
+          <tr><td class="t">아산시 무장애관광 활성화 방안 연구용역</td><td class="d">2025.05–2025.08</td><td class="hide-m">연구원</td><td class="o">아산시</td></tr>
+          <tr><td class="t">2025 요즘여행 유망테마 발굴 및 사업 운영</td><td class="d">2025.04–2025.12</td><td class="hide-m">연구원</td><td class="o">한국관광공사</td></tr>
+          <tr><td class="t">2025 전북 해양관광 활성화 전략수립 컨설팅</td><td class="d">2025.02–2025.04</td><td class="hide-m">연구원</td><td class="o">한국관광공사</td></tr>
+          <tr><td class="t">권역별 2025 해양관광 테마 발굴 및 현장점검</td><td class="d">2024.11–2024.12</td><td class="hide-m">연구원</td><td class="o">한국관광공사</td></tr>
+          <tr><td class="t">2024 빅데이터와 함께하는 똑똑한 컨설팅</td><td class="d">2024.06–2024.12</td><td class="hide-m">연구원</td><td class="o">한국관광공사</td></tr>
+          <tr><td class="t">휴게시설 고객만족 지표개발 및 발전방안 연구</td><td class="d">2024.05–2024.11</td><td class="hide-m">연구원</td><td class="o">한국도로공사 도로교통연구원</td></tr>
+          <tr><td class="t">인구감소 대응을 위한 관광생활인구 확대 방안 연구</td><td class="d">2024.04–2024.08</td><td class="hide-m">연구원</td><td class="o">한국관광공사</td></tr>
+          <tr><td class="t">2024 안전여행상품 선정·관리 운영</td><td class="d">2024.03–2024.12</td><td class="hide-m">연구원</td><td class="o">한국여행업협회</td></tr>
+          <tr><td class="t">2024 강소형 잠재관광지 홍보마케팅 전략 수립 컨설팅</td><td class="d">2024.02–2024.05</td><td class="hide-m">연구원</td><td class="o">한국관광공사</td></tr>
+          <tr><td class="t">2023 주요국 관광기구 조사연구</td><td class="d">2023.08–2023.12</td><td class="hide-m">연구원</td><td class="o">한국관광공사</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- PUBLICATIONS -->
+  <section id="publications">
+    <div class="sec-head"><h2>출판 논문</h2><span class="en">Publications (Peer-reviewed)</span></div>
+    <div class="card" style="padding:6px 6px">
+      <ol class="pubs">
+        <li>
+          <div class="pub-title"><span class="me">단효주</span>, 조민호 (2025). 반려동물 동반 해수욕장의 차별화와 포지셔닝 제안.</div>
+          <div class="pub-meta"><em>관광진흥연구</em>, 13(4), 205–232. <a href="https://doi.org/10.35498/kotes.2025.13.4.205" target="_blank" rel="noopener" class="doi">DOI ↗</a> <span class="yr">2025</span></div>
+        </li>
+        <li>
+          <div class="pub-title"><span class="me">단효주</span>, 김현정, 성보현 (2025). 이용 목적별 고속도로 휴게시설 서비스 품질 개선 우선순위 분석: KANO–Timko 결과 기반 PCSI 적용.</div>
+          <div class="pub-meta"><em>비즈니스융복합연구</em>, 10(4), 277–283. <span class="yr">2025</span></div>
+        </li>
+        <li>
+          <div class="pub-title"><span class="me">단효주</span>, 김현정, 이민우, 박지호 (2025). 고속도로 휴게시설의 이용자 유형별 서비스 품질 개선 연구: KANO–Timko 모델 적용.</div>
+          <div class="pub-meta"><em>서비스경영학회지</em>, 26(2), 42–65. <span class="yr">2025</span></div>
+        </li>
+        <li>
+          <div class="pub-title"><span class="me">단효주</span>, 진진희 (2024). 비혼시대 호텔웨딩에 대한 잠재고객의 주관적 인식 분석: Q방법론 적용.</div>
+          <div class="pub-meta"><em>호텔관광연구</em>, 26(4), 145–158. <span class="yr">2024</span></div>
+        </li>
+        <li>
+          <div class="pub-title"><span class="me">단효주</span>, 진진희 (2024). Q방법론을 적용한 호텔관광전공 한국 대학생과 외국인 유학생 간 서로의 주관적 인식 분석.</div>
+          <div class="pub-meta"><em>융합관광콘텐츠연구</em>, 10(3), 73–90. <span class="yr">2024</span></div>
+        </li>
+        <li>
+          <div class="pub-title">이동아, <span class="me">단효주</span>, 조민호 (2024). 직원 참여형 SNS 마케팅이 고객 반응과 항공사 브랜드 이미지에 미치는 영향.</div>
+          <div class="pub-meta"><em>관광진흥연구</em>, 12(3), 73–93. <span class="yr">2024</span></div>
+        </li>
+        <li>
+          <div class="pub-title"><span class="me">단효주</span>, 조민호 (2024). 발달장애인 가족의 여행 경험에 대한 현상학적 연구: 가족공동체를 중심으로.</div>
+          <div class="pub-meta"><em>관광연구논총</em>, 36(3), 25–46. <span class="yr">2024</span></div>
+        </li>
+        <li>
+          <div class="pub-title">이충민, <span class="me">단효주</span>, 조민호 (2024). 체험경제이론을 활용한 프리다이빙 활동이 플로우와 자기효능감에 미치는 영향.</div>
+          <div class="pub-meta"><em>관광진흥연구</em>, 12, 167–187. <span class="yr">2024</span></div>
+        </li>
+        <li>
+          <div class="pub-title"><span class="me">단효주</span>, 조민호 (2023). 사회화자원이론을 활용한 호텔 신입사원의 직무 자기효능감 개발에 관한 연구.</div>
+          <div class="pub-meta"><em>관광진흥연구</em>, 11(4), 23–49. <span class="yr">2023</span></div>
+        </li>
+      </ol>
+    </div>
+    <p class="note"><b>DOI 링크:</b> 1번 논문은 DOI 연결 완료. 나머지 논문의 DOI/KCI 링크를 주시면 동일하게 연결하겠습니다.</p>
+  </section>
+
+  <!-- PRESENTATIONS -->
+  <section id="presentations">
+    <div class="sec-head"><h2>학술 발표</h2><span class="en">Conference Presentations</span></div>
+    <div class="card tl">
+      <div class="tl-item">
+        <h3>관광 안전관리 정책학습과 정책변동</h3>
+        <div class="sub">제96차 한국관광학회 국제학술대회 (전남 여수)</div>
+        <div class="when">2024.07 · 「할로윈 축제 현장 '이태원 참사' 사례를 통한…」</div>
+      </div>
+      <div class="tl-item">
+        <h3>세계 주요국 관광산업 지속가능성 정책 비교 연구</h3>
+        <div class="sub">제95차 한국관광학회 국제학술대회 (경남 통영)</div>
+        <div class="when">2024.02</div>
+      </div>
+      <div class="tl-item">
+        <h3>발달장애인의 가족으로서 함께 여행한다는 것의 의미</h3>
+        <div class="sub">제95차 한국관광학회 국제학술대회 (경남 통영)</div>
+        <div class="when">2024.02</div>
+      </div>
+      <div class="tl-item">
+        <h3>Study of hotel new employees' adaptation using socialization resources theory: Focusing on development of job self-efficacy</h3>
+        <div class="sub">Asia Pacific Tourism Association (APTA) Conference</div>
+        <div class="when">2023.07</div>
+      </div>
+      <div class="tl-item">
+        <h3>Process of forming intimacy and isolation through role performance among MZ generation hotel employees: Focusing on Erikson's stage of psychosocial development</h3>
+        <div class="sub">Asia Pacific Tourism Association (APTA) Conference</div>
+        <div class="when">2022.07</div>
+      </div>
+      <div class="tl-item">
+        <h3>호텔 조직 내 실무형 팔로워의 정서적 조직 몰입 경험에 관한 분석: 근거이론적 접근</h3>
+        <div class="sub">한국호텔외식관광경영학회 학술대회</div>
+        <div class="when">2022.02</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AWARDS & GRANTS -->
+  <section id="awards">
+    <div class="sec-head"><h2>수상 및 연구비</h2><span class="en">Awards &amp; Grants</span></div>
+    <div class="grid2">
+      <div class="card mini">
+        <h3>🏆 수상 (Awards)</h3>
+        <ul>
+          <li><b>우수 신진연구자상</b><span class="y">2024</span><br><span style="font-size:.86rem;color:var(--muted)">관광연구논총 (학술지)</span></li>
+        </ul>
+      </div>
+      <div class="card mini">
+        <h3>💰 연구비 수주 (Grants)</h3>
+        <ul>
+          <li><b>2025년 우리바다 현장연구 지원사업</b><span class="y">2025</span><br><span style="font-size:.86rem;color:var(--muted)">한국해양수산개발원(KMI) · 참여연구원<br>성과: 「반려동물 동반 해수욕장의 차별화와 포지셔닝 제안」 (관광진흥연구, 2025)</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="sec-head"><h2>보유 기술</h2><span class="en">Skills</span></div>
+    <div class="skillgrid">
+      <div class="skillcard">
+        <h3>🔬 연구방법론</h3>
+        <div class="chips">
+          <span class="chip">Q방법론</span>
+          <span class="chip">근거이론(Grounded Theory)</span>
+          <span class="chip">현상학적 연구</span>
+          <span class="chip">질적내용분석</span>
+          <span class="chip">척도개발·타당화</span>
+          <span class="chip">종단연구</span>
+          <span class="chip">KANO–Timko 모형</span>
+          <span class="chip">PCSI</span>
+          <span class="chip">체험경제이론(4Es)</span>
+        </div>
+      </div>
+      <div class="skillcard">
+        <h3>📊 정량 분석</h3>
+        <div class="chips">
+          <span class="chip alt">SPSS</span>
+          <span class="chip alt">AMOS</span>
+          <span class="chip alt">R</span>
+        </div>
+      </div>
+      <div class="skillcard">
+        <h3>🧩 정성 분석 · 문서화</h3>
+        <div class="chips">
+          <span class="chip alt">MAXQDA</span>
+          <span class="chip alt">Excel</span>
+          <span class="chip alt">PowerPoint</span>
+          <span class="chip alt">생성형 AI 활용</span>
+        </div>
+      </div>
+      <div class="skillcard">
+        <h3>🌐 외국어</h3>
+        <div class="chips">
+          <span class="chip">한국어 (모국어)</span>
+          <span class="chip">English</span>
+          <span class="chip alt">TOEIC 955 (2020.05)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEMBERSHIPS & CERTIFICATIONS -->
+  <section id="memberships">
+    <div class="sec-head"><h2>학회 활동 및 자격증</h2><span class="en">Memberships &amp; Certifications</span></div>
+    <div class="grid2">
+      <div class="card mini">
+        <h3>🎓 학회 활동</h3>
+        <ul>
+          <li><b>한국관광학회</b></li>
+          <li><b>한국호텔외식관광경영학회</b></li>
+          <li><b>Asia Pacific Tourism Association (APTA)</b></li>
+        </ul>
+        <p class="note">※ 정회원/준회원 등 자격 구분이 있으면 알려주세요.</p>
+      </div>
+      <div class="card mini">
+        <h3>📜 자격증</h3>
+        <ul>
+          <li><b>컨벤션 기획사 2급</b><span class="y">2020</span></li>
+          <li><b>광고기획전문가 1급</b><span class="y">2020</span></li>
+          <li><b>브랜드 기획자 1급</b><span class="y">2020</span></li>
+          <li><b>전산회계 2급</b><span class="y">2017</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="brand-f">단효주 · Hyoju Dan</div>
+  <p style="margin-top:6px">관광학 박사 · Tourism Research Portfolio</p>
+  <p style="margin-top:6px"><a href="mailto:dhj0804@hanyang.ac.kr">dhj0804@hanyang.ac.kr</a> · <a href="mailto:eksgywn0804@gmail.com">eksgywn0804@gmail.com</a></p>
+  <p style="margin-top:14px;font-size:.78rem;color:#aab">© 2026 Hyoju Dan. Last updated 2026.06.</p>
+</footer>
+
+</body>
+</html>
