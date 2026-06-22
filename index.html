@@ -103,6 +103,9 @@
 
   .lead{font-size:1.05rem;color:var(--ink-soft);line-height:1.95}
   .lead strong{color:var(--ink);font-weight:600}
+  .interest-body p{font-size:1rem;color:var(--ink-soft);line-height:1.9;margin-bottom:15px}
+  .interest-body p:last-child{margin-bottom:0}
+  .interest-body strong{color:var(--ink);font-weight:600}
 
   /* research experience timeline */
   .tl{position:relative;padding-left:26px}
@@ -110,6 +113,7 @@
   .tl-item{position:relative;margin-bottom:22px}
   .tl-item::before{content:"";position:absolute;left:-26px;top:6px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--accent)}
   .tl-item h3{font-size:1.04rem;font-weight:700}
+  .tl-item .auth{font-size:.9rem;color:var(--ink-soft);margin:4px 0 2px;font-weight:500}
   .tl-item .sub{color:var(--accent);font-weight:600;font-size:.9rem;margin:2px 0 6px}
   .tl-item .when{color:var(--muted);font-size:.85rem}
   .tl-item p{color:var(--ink-soft);font-size:.95rem;margin-top:6px}
@@ -172,6 +176,7 @@
   table.proj td.t{color:var(--ink);font-weight:500}
   table.proj td.d{white-space:nowrap;color:var(--accent);font-weight:600;font-size:.84rem}
   table.proj td.o{white-space:nowrap;color:var(--muted);font-size:.85rem}
+  table.proj td.role{white-space:nowrap;font-size:.82rem;color:var(--muted);text-align:center}
   @media (max-width:720px){
     table.proj .hide-m{display:none}
     table.proj th,table.proj td{padding:9px 10px}
@@ -195,17 +200,16 @@
 
 <header class="nav">
   <div class="nav-inner">
-    <div class="brand">단효주 <span>· 研究 Portfolio</span></div>
+    <div class="brand">단효주</div>
     <nav class="menu">
       <a href="#about">소개</a>
       <a href="#education">학력</a>
-      <a href="#interests">연구분야</a>
+      <a href="#interests">관심분야</a>
       <a href="#experience">연구경력</a>
       <a href="#publications">논문</a>
       <a href="#presentations">학술발표</a>
       <a href="#awards">수상·연구비</a>
-      <a href="#skills">기술</a>
-      <a href="#memberships">학회·자격</a>
+      <a href="#skills">기술·자격</a>
     </nav>
   </div>
 </header>
@@ -270,8 +274,6 @@
         <div class="date">~ 2021.02</div>
       </div>
     </div>
-    <p class="note"><b>확인 필요:</b> 석사 학위를 별도로 취득하셨다면 추가하겠습니다. (현재 석·박사 통합과정 기준으로 작성)</p>
-
     <div class="card thesis">
       <div class="thesis-tag">박사학위논문 · Doctoral Dissertation</div>
       <h3 class="thesis-title">호텔산업 사회초년생의 통합적 직무경험에 관한 연구</h3>
@@ -285,21 +287,19 @@
     </div>
   </section>
 
-  <!-- RESEARCH INTERESTS -->
+  <!-- AREAS OF EXPERTISE & PROFESSIONAL INTERESTS -->
   <section id="interests">
-    <div class="sec-head"><h2>연구 및 관심 분야</h2><span class="en">Research Interests</span></div>
-    <div class="card">
-      <p class="lead">
-        저의 연구는 <strong>관광·환대 산업의 인적자원</strong>, 특히 사회초년생이 직무를 수행하며
-        <strong>내적자원을 일관된 체계로 형성해가는 통합적 직무경험</strong>에 주목합니다.
-        박사학위논문에서는 <strong>근거이론(발견)과 척도개발(검증)을 잇는 혼합연구(MM-GT)</strong> 설계를 통해
-        호텔산업 사회초년생의 통합적 직무경험에 관한 실체이론을 도출하고 이를 측정하는 척도를 개발·타당화하였습니다.
-        방법론적으로는 <strong>근거이론·현상학·Q방법론</strong> 등 질적 접근과 <strong>KANO–Timko·PCSI</strong> 등
-        정량적 서비스품질 분석을 함께 활용하여 현상의 주관적 의미와 객관적 개선 우선순위를 통합적으로 규명합니다.
-        나아가 <strong>해양레저관광</strong>과 <strong>발달장애인 가족 여행 등 포용적 관광</strong>으로 관심을 확장하며,
-        산업 현장의 문제를 학술적 엄밀성과 정책적 실효성으로 연결하는 연구를 지향합니다.
-      </p>
-      <p class="note">※ 지원 동기·연구 방향에 맞춰 문구는 자유롭게 수정 가능합니다.</p>
+    <div class="sec-head"><h2>전문 분야 및 직무 관심 분야</h2><span class="en">Areas of Expertise &amp; Professional Interests</span></div>
+    <div class="card interest-body">
+      <p>저의 주요 관심 분야는 <strong>호텔관광 분야의 인적자원관리와 조직행동</strong>입니다. 박사학위논문에서는 호텔산업 사회초년생의 직무경험과 내적자원 형성 과정을 다루며, 호텔 조직 안에서 구성원이 어떻게 적응하고 성장하며, 직무수행에 필요한 태도와 역량을 형성해 가는지를 살펴보았습니다.</p>
+
+      <p>저는 호텔산업의 경쟁력이 결국 사람과 조직에서 출발한다고 생각합니다. 호텔 서비스는 시설이나 시스템만으로 완성되는 것이 아니라, 고객과 직접 만나는 직원의 태도, 판단, 감정조절, 문제해결 능력, 그리고 부서 간 협업 과정을 통해 구체화됩니다. 따라서 구성원이 어떤 조직문화를 경험하고, 어떤 방식으로 성장하며, 현장에서 자신의 역량을 발휘할 수 있는지가 서비스 품질과 고객경험, 나아가 기업의 지속가능한 성과에 중요한 영향을 미친다고 보고 있습니다.</p>
+
+      <p>이러한 관점에서 저는 사람과 조직에 대한 이해를 바탕으로 <strong>호텔기업의 인재관리, 직원경험, 조직문화, 리더십, 서비스 품질 개선</strong>에 기여하는 업무를 지향합니다. 특히 현장에서 발생하는 문제를 단순히 개인의 역량 부족이나 일시적인 운영상의 문제로만 보기보다, 구성원이 일하는 방식, 조직의 지원 체계, 리더십, 협업 구조, 고객 접점에서의 행동이 어떻게 연결되어 있는지를 분석하고 개선하는 데 관심이 있습니다.</p>
+
+      <p>또한 <strong>접근가능한 관광(Accessible Tourism)</strong>에도 관심을 가지고 있습니다. 접근가능한 관광은 단순한 물리적 편의 제공을 넘어, 다양한 고객이 동등하게 관광과 환대 서비스를 경험할 수 있도록 하는 서비스 설계와 운영의 문제라고 생각합니다. 이는 호텔기업의 고객경험 관리, 서비스 포용성, ESG 경영, 새로운 고객 수요 대응과도 연결될 수 있는 영역입니다.</p>
+
+      <p>앞으로 저는 호텔관광 분야에서 축적한 학문적 이해와 현장 중심의 문제의식을 바탕으로, 호텔기업의 인재관리와 조직운영, 서비스 품질 개선 과정에 실질적으로 기여하고자 합니다. 특히 구성원의 성장과 고객경험 향상이 함께 이루어질 수 있도록 사람과 조직에 대한 분석적 통찰을 제공하고, 현장 문제 해결에 기여하는 역할을 하고자 합니다.</p>
     </div>
   </section>
 
@@ -353,20 +353,20 @@
           </tr>
         </thead>
         <tbody>
-          <tr><td class="t">양평관광 대표간식 공모전 용역</td><td class="d">2026.01–2026.07</td><td class="hide-m">연구원</td><td class="o">양평군청 관광과</td></tr>
-          <tr><td class="t">이용자 중심의 거점공간 서비스 품질 진단 및 데이터 기반 미래형 거점 모델 개발 연구</td><td class="d">2026.05–2026.10</td><td class="hide-m">연구원</td><td class="o">한국도로공사 도로교통연구원</td></tr>
-          <tr><td class="t">시장 맞춤형 마케팅 전략 조사연구</td><td class="d">2025.07–2025.12</td><td class="hide-m">연구원</td><td class="o">한국관광공사</td></tr>
-          <tr><td class="t">2025년 소담스퀘어 충북 디지털커머스 활성화를 위한 지역관광 연계방안 연구</td><td class="d">2025.06–2025.11</td><td class="hide-m">연구원</td><td class="o">소담스퀘어 충북</td></tr>
-          <tr><td class="t">아산시 무장애관광 활성화 방안 연구용역</td><td class="d">2025.05–2025.08</td><td class="hide-m">연구원</td><td class="o">아산시</td></tr>
-          <tr><td class="t">2025 요즘여행 유망테마 발굴 및 사업 운영</td><td class="d">2025.04–2025.12</td><td class="hide-m">연구원</td><td class="o">한국관광공사</td></tr>
-          <tr><td class="t">2025 전북 해양관광 활성화 전략수립 컨설팅</td><td class="d">2025.02–2025.04</td><td class="hide-m">연구원</td><td class="o">한국관광공사</td></tr>
-          <tr><td class="t">권역별 2025 해양관광 테마 발굴 및 현장점검</td><td class="d">2024.11–2024.12</td><td class="hide-m">연구원</td><td class="o">한국관광공사</td></tr>
-          <tr><td class="t">2024 빅데이터와 함께하는 똑똑한 컨설팅</td><td class="d">2024.06–2024.12</td><td class="hide-m">연구원</td><td class="o">한국관광공사</td></tr>
-          <tr><td class="t">휴게시설 고객만족 지표개발 및 발전방안 연구</td><td class="d">2024.05–2024.11</td><td class="hide-m">연구원</td><td class="o">한국도로공사 도로교통연구원</td></tr>
-          <tr><td class="t">인구감소 대응을 위한 관광생활인구 확대 방안 연구</td><td class="d">2024.04–2024.08</td><td class="hide-m">연구원</td><td class="o">한국관광공사</td></tr>
-          <tr><td class="t">2024 안전여행상품 선정·관리 운영</td><td class="d">2024.03–2024.12</td><td class="hide-m">연구원</td><td class="o">한국여행업협회</td></tr>
-          <tr><td class="t">2024 강소형 잠재관광지 홍보마케팅 전략 수립 컨설팅</td><td class="d">2024.02–2024.05</td><td class="hide-m">연구원</td><td class="o">한국관광공사</td></tr>
-          <tr><td class="t">2023 주요국 관광기구 조사연구</td><td class="d">2023.08–2023.12</td><td class="hide-m">연구원</td><td class="o">한국관광공사</td></tr>
+          <tr><td class="t">양평관광 대표간식 공모전 용역</td><td class="d">2026.01–2026.07</td><td class="role hide-m">연구원</td><td class="o">양평군청 관광과</td></tr>
+          <tr><td class="t">이용자 중심의 거점공간 서비스 품질 진단 및 데이터 기반 미래형 거점 모델 개발 연구</td><td class="d">2026.05–2026.10</td><td class="role hide-m">연구원</td><td class="o">한국도로공사 도로교통연구원</td></tr>
+          <tr><td class="t">시장 맞춤형 마케팅 전략 조사연구</td><td class="d">2025.07–2025.12</td><td class="role hide-m">연구원</td><td class="o">한국관광공사</td></tr>
+          <tr><td class="t">2025년 소담스퀘어 충북 디지털커머스 활성화를 위한 지역관광 연계방안 연구</td><td class="d">2025.06–2025.11</td><td class="role hide-m">연구원</td><td class="o">소담스퀘어 충북</td></tr>
+          <tr><td class="t">아산시 무장애관광 활성화 방안 연구용역</td><td class="d">2025.05–2025.08</td><td class="role hide-m">연구원</td><td class="o">아산시</td></tr>
+          <tr><td class="t">2025 요즘여행 유망테마 발굴 및 사업 운영</td><td class="d">2025.04–2025.12</td><td class="role hide-m">연구원</td><td class="o">한국관광공사</td></tr>
+          <tr><td class="t">2025 전북 해양관광 활성화 전략수립 컨설팅</td><td class="d">2025.02–2025.04</td><td class="role hide-m">연구원</td><td class="o">한국관광공사</td></tr>
+          <tr><td class="t">권역별 2025 해양관광 테마 발굴 및 현장점검</td><td class="d">2024.11–2024.12</td><td class="role hide-m">연구원</td><td class="o">한국관광공사</td></tr>
+          <tr><td class="t">2024 빅데이터와 함께하는 똑똑한 컨설팅</td><td class="d">2024.06–2024.12</td><td class="role hide-m">연구원</td><td class="o">한국관광공사</td></tr>
+          <tr><td class="t">휴게시설 고객만족 지표개발 및 발전방안 연구</td><td class="d">2024.05–2024.11</td><td class="role hide-m">연구원</td><td class="o">한국도로공사 도로교통연구원</td></tr>
+          <tr><td class="t">인구감소 대응을 위한 관광생활인구 확대 방안 연구</td><td class="d">2024.04–2024.08</td><td class="role hide-m">연구원</td><td class="o">한국관광공사</td></tr>
+          <tr><td class="t">2024 안전여행상품 선정·관리 운영</td><td class="d">2024.03–2024.12</td><td class="role hide-m">연구원</td><td class="o">한국여행업협회</td></tr>
+          <tr><td class="t">2024 강소형 잠재관광지 홍보마케팅 전략 수립 컨설팅</td><td class="d">2024.02–2024.05</td><td class="role hide-m">연구원</td><td class="o">한국관광공사</td></tr>
+          <tr><td class="t">2023 주요국 관광기구 조사연구</td><td class="d">2023.08–2023.12</td><td class="role hide-m">연구원</td><td class="o">한국관광공사</td></tr>
         </tbody>
       </table>
     </div>
@@ -423,32 +423,38 @@
     <div class="sec-head"><h2>학술 발표</h2><span class="en">Conference Presentations</span></div>
     <div class="card tl">
       <div class="tl-item">
-        <h3>관광 안전관리 정책학습과 정책변동</h3>
+        <h3>할로윈 축제의 현장 '이태원 참사' 사례를 통한 관광 안전관리 정책학습과 정책변동</h3>
+        <div class="auth">김민경, <span class="me">단효주</span>, 장희선, 이훈</div>
         <div class="sub">제96차 한국관광학회 국제학술대회 (전남 여수)</div>
-        <div class="when">2024.07 · 「할로윈 축제 현장 '이태원 참사' 사례를 통한…」</div>
+        <div class="when">2024.07</div>
       </div>
       <div class="tl-item">
         <h3>세계 주요국 관광산업 지속가능성 정책 비교 연구</h3>
+        <div class="auth"><span class="me">단효주</span>, 김현정</div>
         <div class="sub">제95차 한국관광학회 국제학술대회 (경남 통영)</div>
         <div class="when">2024.02</div>
       </div>
       <div class="tl-item">
         <h3>발달장애인의 가족으로서 함께 여행한다는 것의 의미</h3>
+        <div class="auth"><span class="me">단효주</span>, 조민호</div>
         <div class="sub">제95차 한국관광학회 국제학술대회 (경남 통영)</div>
         <div class="when">2024.02</div>
       </div>
       <div class="tl-item">
         <h3>Study of hotel new employees' adaptation using socialization resources theory: Focusing on development of job self-efficacy</h3>
+        <div class="auth"><span class="me">Hyoju Dan</span>, Minho Cho</div>
         <div class="sub">Asia Pacific Tourism Association (APTA) Conference</div>
         <div class="when">2023.07</div>
       </div>
       <div class="tl-item">
         <h3>Process of forming intimacy and isolation through role performance among MZ generation hotel employees: Focusing on Erikson's stage of psychosocial development</h3>
+        <div class="auth"><span class="me">Hyoju Dan</span>, Minho Cho</div>
         <div class="sub">Asia Pacific Tourism Association (APTA) Conference</div>
         <div class="when">2022.07</div>
       </div>
       <div class="tl-item">
         <h3>호텔 조직 내 실무형 팔로워의 정서적 조직 몰입 경험에 관한 분석: 근거이론적 접근</h3>
+        <div class="auth"><span class="me">단효주</span>, 조민호</div>
         <div class="sub">한국호텔외식관광경영학회 학술대회</div>
         <div class="when">2022.02</div>
       </div>
@@ -476,7 +482,7 @@
 
   <!-- SKILLS -->
   <section id="skills">
-    <div class="sec-head"><h2>보유 기술</h2><span class="en">Skills</span></div>
+    <div class="sec-head"><h2>보유 기술 및 자격증</h2><span class="en">Skills &amp; Certifications</span></div>
     <div class="skillgrid">
       <div class="skillcard">
         <h3>🔬 연구방법론</h3>
@@ -517,33 +523,18 @@
           <span class="chip alt">TOEIC 955 (2020.05)</span>
         </div>
       </div>
+      <div class="skillcard">
+        <h3>📜 자격증</h3>
+        <div class="chips">
+          <span class="chip alt">컨벤션 기획사 2급 (2020)</span>
+          <span class="chip alt">광고기획전문가 1급 (2020)</span>
+          <span class="chip alt">브랜드 기획자 1급 (2020)</span>
+          <span class="chip alt">전산회계 2급 (2017)</span>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- MEMBERSHIPS & CERTIFICATIONS -->
-  <section id="memberships">
-    <div class="sec-head"><h2>학회 활동 및 자격증</h2><span class="en">Memberships &amp; Certifications</span></div>
-    <div class="grid2">
-      <div class="card mini">
-        <h3>🎓 학회 활동</h3>
-        <ul>
-          <li><b>한국관광학회</b></li>
-          <li><b>한국호텔외식관광경영학회</b></li>
-          <li><b>Asia Pacific Tourism Association (APTA)</b></li>
-        </ul>
-        <p class="note">※ 정회원/준회원 등 자격 구분이 있으면 알려주세요.</p>
-      </div>
-      <div class="card mini">
-        <h3>📜 자격증</h3>
-        <ul>
-          <li><b>컨벤션 기획사 2급</b><span class="y">2020</span></li>
-          <li><b>광고기획전문가 1급</b><span class="y">2020</span></li>
-          <li><b>브랜드 기획자 1급</b><span class="y">2020</span></li>
-          <li><b>전산회계 2급</b><span class="y">2017</span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
 
 </main>
 
